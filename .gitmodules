@@ -2,9 +2,18 @@
 	path = .registry
 	url = https://github.com/joeroe/joeroe.r-universe.dev
 	branch = HEAD
+[submodule "c14"]
+	path = c14
+	url = https://github.com/joeroe/c14
+[submodule "controller"]
+	path = controller
+	url = https://github.com/joeroe/controller
 [submodule "era"]
 	path = era
 	url = https://github.com/joeroe/era
 [submodule "rpaleoclim"]
 	path = rpaleoclim
 	url = https://github.com/joeroe/rpaleoclim
+[submodule "stratigraphr"]
+	path = stratigraphr
+	url = https://github.com/joeroe/stratigraphr
